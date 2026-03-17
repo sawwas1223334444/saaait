@@ -1,0 +1,702 @@
+@import url('reset.css');
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.comtainer{
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header {
+    padding: 25px 0;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    letter-spacing: 1px;
+}
+
+.header-links {
+    display: flex;
+    color: gray;
+    gap: 30px; 
+}
+
+.header-links li {
+    margin-left: 0; /*15px*/
+}
+
+.link { /*Стиль для самых ссылок*/
+    font-size: 1rem;
+    font-weight: 500;
+    color: #555; 
+    position: relative; 
+}
+
+.cart{
+    display: flex;
+    align-items: center;
+     gap: 15px;
+}
+
+.cart li+li{
+    margin-left: 15px;
+}
+
+.button{
+    color: white;
+    background-color: rgb(105, 105, 105);
+    padding: 10px 15px;
+    border-radius: 30px;
+}
+
+.button-primary { 
+    background-color: #4e4b4b; 
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 30px;
+}
+
+.main{
+    margin-top: 100px;
+}
+
+.main-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-title{
+    font-size: 60px;
+    font-weight: 700;
+    max-width: 500px;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+span{
+    color: rgb(92, 172, 13);
+}
+
+.main-discroption{
+    margin-top: 20px;
+    margin-bottom: 50px;
+    color: gray;
+    max-width: 500px;
+}
+
+.main-button{
+    color: white;
+    background-color: lch(60.99% 74.6 126.89);
+    padding: 10px 15px;
+    border-radius: 30px;
+}
+
+.section-title { 
+    font-size: 48px;
+    font-weight: 800;
+    color: #000;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.why-choose-us {
+    padding: 50px 0;
+    margin-top: 70px; 
+    background-color: #fff;
+}
+
+.section-subtitle { 
+    font-size: 18px;
+    color: #555;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 20px ;
+    margin-bottom: 55px;
+    line-height: 1.5;
+}
+
+.reasons-flex {
+    display: flex;
+    justify-content: space-around; 
+    gap: 30px;
+}
+
+.reason-item {
+    text-align: center;
+    padding: 30px; /* верхний/нижний отступ */
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.reason-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.reason-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.reason-description {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 60px;
+}
+
+.reason-count {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.reason-label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    letter-spacing: 0.5px;
+}
+/*третья*/
+.about-us {
+  margin-top: 100px;
+  padding: 60px 0;
+}
+
+.about-flex {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.about-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.about-images {
+  flex: 1;
+  min-width: 300px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.about-images img {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  transform: scale(1.7);
+  transform-origin: left;
+}
+
+.about-content .button {
+  background-color: #7cb45e;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.subscribe {
+  margin-top: 100px;
+  padding: 60px 0;
+  background-color: var(--bg-soft);
+  text-align: center;
+}
+
+.subscribe p {
+  color: var(--muted);
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.subscribe-form input {
+  padding: 12px 20px;
+  border: 1px solid #ddd;
+  border-radius: var(--radius-lg);
+  width: 300px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.subscribe-form button {
+  padding: 12px 25px;
+  font-size: 14px;
+  background-color: #7cb45e;  /* зеленый фон */
+  color: white;  /* белый текст */
+  border: none;  /* убрать обводку */
+  border-radius: 30px;  /* скругление */
+  cursor: pointer;
+}
+
+.fresh-vegetables {
+    padding: 80px 0;
+    margin-top: 50px;
+}
+
+.fresh-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.fresh-content {
+    flex: 1;
+    order: 2;
+}
+
+.fresh-title {
+    font-size: 55px;
+    color: #1d3b1a;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.fresh-description {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.fresh-button {
+    display: inline-block;
+    background-color: #7cb45e;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(124, 180, 94, 0.3);
+}
+
+.fresh-image {
+    flex: 1;
+    order: 1; /* изображение первое (слева)*/
+}
+
+.special-dishes {
+    padding: 100px 0;
+    background-color: #fff;
+    margin-top: 50px;
+}
+
+.special-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.special-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.special-subtitle {
+    font-size: 20px;
+    color: #000000;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.dishes-flex {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.dish-card {
+    flex: 0 1 350px;
+    background: #fff;
+    border-radius: 30px;
+    padding: 30px 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    text-align: center;
+    border: 1px solid rgba(124, 180, 94, 0.1);
+}
+
+
+.dish-image {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 5px solid #f0f7ea;
+}
+
+.dish-name {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1d3b1a;
+    margin-bottom: 15px;
+}
+
+.dish-description {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.7;
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+.button.view-all {
+  background-color: #7cb45e;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  display: table;
+  margin: 40px auto 0;
+}
+
+/* Стили для футера */
+.footer {
+  margin-top: 100px;
+  background-color: var(--bg-soft);
+}
+
+.footer-flex {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-column h3,
+.footer-column h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.footer-column p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.footer-column li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: var(--muted);
+  transition: color .3s;
+}
+
+.footer-column a:hover {
+  color: var(--green);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #14da46;
+  color: #ffffff;  /* БЕЛЫЙ текст */
+  font-size: 12px;
+  background-color: #349e37;  /* ТЕМНО-ЗЕЛЕНЫЙ фон */
+  padding: 10px 0;
+}
+
+/* -------- 768 (tablet & below) -------- */
+@media (max-width: 768px) {
+  :root {
+    --pad-x: 24px;
+  }
+
+  div.feature::after {
+    display: none;
+}
+
+  .header-flex {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main {
+    margin-top: 70px;
+  }
+
+  .main-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-title {
+    font-size: 44px;
+    max-width: 680px;
+  }
+
+  .main-description {
+    max-width: 680px;
+    margin-bottom: 35px;
+  }
+
+  .about-images {
+    grid-template-columns: 1fr;
+  }
+
+  .about-images img {
+    transform: none;
+  }
+
+  .fresh-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* (2) Уменьшаем указанные картинки на всех моб. версиях (начиная с 768) */
+  /* уменьшенные картинки блюд — все мобильные */
+  img[src$="Group 4114.png"],
+  img[src$="image666.png"],
+  img[src$="image(2).png"],
+  img[src$="image (1).png"] {
+    width: min(260px, 85%);
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
+  }
+
+
+  /* (3) Мобильный "слайдер" для .features: свайп по карточкам + аккуратное раскрытие */
+  .features {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    padding: 6px 2px 14px;
+    gap: 12px;
+  }
+
+  .features::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .features::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, .12);
+    border-radius: 999px;
+  }
+
+  .feature {
+    flex: 0 0 78%;
+    min-width: 0;
+    scroll-snap-align: center;
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    cursor: pointer;
+  }
+
+  /* "выползает" инфо (CSS-only): по умолчанию текст компактный */
+  .feature p {
+    max-height: 2.7em;
+    /* ~2 строки */
+    overflow: hidden;
+    transition: max-height .25s ease;
+  }
+
+  /* Если сможете добавить tabindex="0" в .feature — будет раскрываться по тапу/фокусу */
+  .feature:focus,
+  .feature:focus-within {
+    outline: none;
+  }
+
+  .feature:focus p,
+  .feature:focus-within p {
+    max-height: 200px;
+    /* раскрытие */
+  }
+
+  /* Подсказка (не ломает дизайн): показываем лёгкую "ручку" снизу у карточки */
+  .feature::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    width: 42px;
+    height: 4px;
+    transform: translateX(-50%);
+    border-radius: 999px;
+    background: rgba(0, 0, 0, .10);
+  }
+}
+
+/* -------- 414 (phone) -------- */
+@media (max-width: 414px) {
+  :root {
+    --pad-x: 16px;
+  }
+
+  .header-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 8px;
+  }
+
+  .cart {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main {
+    margin-top: 55px;
+  }
+
+  .main-title {
+    font-size: 34px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-subtitle {
+    margin-bottom: 30px;
+  }
+
+  .features,
+  .stats {
+    gap: 14px;
+  }
+
+  .feature,
+  .stat {
+    min-width: 0;
+  }
+
+  .subscribe-form input {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  /* (1) На 414 скрываем конкретную картинку hero */
+  img[src$="main-image.png"] {
+    display: none !important;
+  }
+
+  /* (2) Ещё компактнее указанные картинки на телефоне */
+  img[src$="Group 4114.png"],
+  img[src$="image666.png"],
+  img[src$="image(2).png"],
+  img[src$="image (1).png"] {
+    width: min(220px, 80%);
+  }
+
+  /* (3) Слайдер для фич — карточка шире, чтобы читалось */
+  .feature {
+    flex-basis: 86%;
+  }
+}
+
+/* -------- 320 (small phone) -------- */
+@media (max-width: 320px) {
+  .main-title {
+    font-size: 30px;
+  }
+
+  .button,
+  .main-button {
+    padding: 10px 18px;
+    font-size: 15px;
+  }
+
+  .feature img {
+    width: 54px;
+    height: 54px;
+  }
+
+  /* (2) Самый компактный размер картинок для 320 */
+  img[src$="Group 4114.png"],
+  img[src$="image666.png"],
+  img[src$="image(2).png"],
+  img[src$="image (1).png"] {
+    width: min(200px, 78%);
+  }
+
+
+  /* (3) В маленьком экране делаем карточку чуть уже для удобного свайпа */
+  .feature {
+    flex-basis: 90%;
+  }
+}
+
+/* Special dishes — компактные отступы */
+.special-dishes .section-subtitle{
+  margin-bottom: 24px;
+}
+
+.special-dishes .dishes-grid{
+  margin-top: 24px;
+}
+
+.special-dishes .view-all{
+  margin-top: 20px;
+}
+
+@media (max-width: 414px){
+  .special-dishes .section-subtitle{
+    margin-bottom: 16px;
+  }
+
+  .special-dishes .dishes-grid{
+    margin-top: 16px;
+  }
+
+  .special-dishes .view-all{
+    margin-top: 14px;
+  }
+}
+
+
+
+
